@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <section class="first-section">
+        <div class="navbar-section">
+
+            <header>
+                <nav class="navbar">
+                    <div class="logo"> GTG</div>
+                    <ul class="nav-links">
+                        <li><a href="home.html">Home</a></li>
+                        <li>
+                            <select id="shopList">
+                                <option value="">Shop</option>
+                                <option value="flipkart.html">Flipkart</option>
+                                <option value="blinkit.html">Blinkit</option>
+                                <option value="myntra.html">Myntra</option>
+                            </select>
+                        </li>
+                        <li><a href="fragrances.html">Fragrances</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                    <div class="actions">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2"
+                            stroke-linecap="round" stroke-linejoin="round" style="cursor:pointer;">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+
+                        <button class="btn"> Shop Now </button>
+                    </div>
+
+                </nav>
+            </header>
+        </div>
+
+        <div class="hero">
+            <div class="hero-content">
+                <img class="badage" src="assets/Frame.png" alt="">
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="second-section">
+        <!-- left: Product details -->
+
+        <div class="product-section">
+
+            <div class="main-image-box">
+                <button class="arrow left" onclick="prevImage()">&#8592;</button>
+
+                <img id="mainImg" src="assets/fragrance1.png" alt="Perfume">
+
+                <button class="arrow right" onclick="nextImage()">&#8594;</button>
+
+                <div class="dots inside">
+                    <span class="dot active" onclick="showArrowImage(0)"></span>
+                    <span class="dot" onclick="showArrowImage(1)"></span>
+                    <span class="dot" onclick="showArrowImage(2)"></span>
+                </div>
+            </div>
+
+            <div class="thumb-grid">
+                <img src="assets/pexels1.png" onclick="thumbClick(0)">
+                <img src="assets/pexels2.png" onclick="thumbClick(1)">
+                <img src="assets/pexels3.png" onclick="thumbClick(2)">
+                <img src="assets/pexels4.png" onclick="thumbClick(3)">
+
+                <img src="assets/pexels1.png" onclick="thumbClick(0)">
+                <img src="assets/pexels2.png" onclick="thumbClick(1)">
+                <img src="assets/pexels3.png" onclick="thumbClick(2)">
+                <img src="assets/pexels4.png" onclick="thumbClick(3)">
+
+            </div>
+
+
+        </div>
+
+        <div class=""></div>
+
+        <!-- Right: Product details -->
+        <div class="product-details">
+            <h1>GTG Perfumes</h1>
+            <div class="rating">★★★★☆ 4.7 (999+ reviews)</div>
+            <p class="description">
+                Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance.
+                Crafted for those who seek to elevate their essence with purpose and sophistication.
+            </p>
+
+            <div class="subscription">
+                <h3 class="headingtitle">Most Popular</h3>
+
+                <label>
+                    <input type="radio" name="subscription" checked style="accent-color: #003203;"
+                        onchange="updateCartLink(this)">
+                    Single Subscription <strong style="margin-left: 298px; position: absolute;">$99.99</strong><s
+                        style="color: #80808069; position: absolute; margin-left: 365px;">$146</s>
+                </label>
+                <hr>
+
+                <div class="Fragrancebox">
+                    <div>
+                        <p style="color: #003203;">Choose a Fragrance:</p>
+                    </div>
+
+                    <div style="display: flex; gap: 20px;">
+                        <!-- First Product -->
+                        <div class="productimgdiv">
+                            <img src="assets/Button - Large.png" alt="" class="buttonimg">
+                            <img src="assets/fragrance1.png" alt="Fragrance 1" class="fragranceimgdiv">
+                            <div class="productdiv">
+                                <input type="radio" name="selectedProduct" value="link1"
+                                    onchange="updateCartLink(this)">
+                                <span style="color: #0032035e;">Original</span>
+                                
+                            </div>
+                        </div>
+
+                        <!-- Second Product -->
+                        <div class="productimgdiv">
+                            <img src="assets/fragrance2.png" alt="Fragrance 2" class="fragranceimgdiv">
+                            <div class="productdiv">
+                                <input type="radio" name="selectedProduct" value="link2"
+                                    onchange="updateCartLink(this)">
+                                <span style="color: #0032035e;">Lily</span>
+                            </div>
+                        </div>
+                        <!-- thired Product  -->
+                        <div class="productimgdiv">
+                            <img src="assets/fragrance3.png" alt="Fragrance 3" class="fragranceimgdiv">
+                            <div class="productdiv">
+                                <input type="radio" name="selectedProduct" value="link2"
+                                    onchange="updateCartLink(this)">
+                                <span style="color: #0032035e;">Rose</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div>
+                        <p style="color: #003203;">What’s Included:</p>
+                    </div>
+
+                    <div class="includedtwo">
+                        <img src="assets/fragrance4.png">
+                        <img src="assets/fragrance5.png">
+                    </div>
+
+                    <div class="benefits">
+                        <img src="assets/contentbox.png" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="labelsubscription">
+
+                <input type="radio" name="subscription" checked style="accent-color: #003203;"
+                    onchange="updateCartLink(this)">
+                Single Subscription <strong
+                    style="margin-left: 260px; position: absolute; color: #003203;"><b>$99.99</strong><s
+                    style="color: #80808069; position: absolute; margin-left: 332px;">$146</s>
+
+            </div>
+
+            <!--  button shown first -->
+            <button id="showOptionsBtn" class="add-to-cart">Add to Cart</button>
+
+
+            <!--  hidden section -->
+            <div id="optionsSection" style="display: none;">
+
+                <h3>Fragrances</h3>
+                <label><input type="radio" name="fragrance" value="f1" checked class="radiobutton"> Original</label><br>
+                <label><input type="radio" name="fragrance" value="f2" class="radiobutton"> Lily</label><br>
+                <label><input type="radio" name="fragrance" value="f3" class="radiobutton"> Rose</label><br><br>
+
+                <h3>Purchase Type</h3>
+                <label><input type="radio" name="purchase" value="p1" checked class="radiobutton"> Single</label><br>
+                <label><input type="radio" name="purchase" value="p2" class="radiobutton"> Subscription</label><br>
+                <label><input type="radio" name="purchase" value="p3" class="radiobutton"> Combo</label><br><br>
+
+                <!-- this button should work -->
+                <button id="finalAddCart" class="add-to-cart">Confirm Add to Cart</button>
+
+            </div>
+        </div>
+
+
+    </section>
+
+    <section class="third-section">
+        <!-- left Part -->
+        <div>
+            <h1 style="color:#003203">Our Collection</h1>
+            <div style="line-height: 30px;">
+                <img src="assets/Signature Scents1.png"><br>
+                <img src="assets/Signature Scents2.png"><br>
+                <img src="assets/Signature Scents3.png"><br>
+                <img src="assets/Signature Scents4.png"><br>
+            </div>
+        </div>
+        <div>
+            <img src="assets/cottonbro.png" alt="" class="cottonbroimg">
+        </div>
+    </section>
+
+    <section class="fourth-section">
+        <div class="stats-section">
+            <div class="stat-box">
+                <div class="stat-percent" data-target="84">0%</div>
+                <p class="stat-text">
+                    Lorem ipsum dolor sit amet,<br>
+                    consectetur adipiscing elit
+                </p>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-percent" data-target="78">0%</div>
+                <p class="stat-text">
+                    Lorem ipsum dolor sit amet,<br>
+                    consectetur adipiscing elit
+                </p>
+            </div>
+        </div>
+
+        <div class="stat-box">
+            <div class="stat-percent">89%</div>
+            <p class="stat-text">
+                Lorem ipsum dolor sit amet,<br>
+                consectetur adipiscing elit
+            </p>
+        </div>
+
+        <div class="stat-box">
+            <div class="stat-percent">90%</div>
+            <p class="stat-text">
+                Lorem ipsum dolor sit amet,<br>
+                consectetur adipiscing elit
+            </p>
+        </div>
+
+    </section>
+
+    <div class="three-lines">
+        <img src="assets/threelines.png" alt="">
+    </div>
+
+
+    <section class="fifth-section">
+        <div class="comparison-section">
+            <h2>Why GTG is the #1 Choice</h2>
+
+            <table class="comparison-table">
+
+                <thead>
+                    <tr>
+                        <th class="qualities-title">Qualities</th>
+
+                        <th class="product highlight">
+                            <img src="assets/pexels0.png" alt="">
+                            <p>GTG</p>
+                        </th>
+
+                        <th class="product">
+                            <img src="assets/pexels1.png" alt="">
+                            <p>Arose</p>
+                        </th>
+
+                        <th class="product">
+                            <img src="assets/pexels3.png" alt="">
+                            <p>Bella</p>
+                        </th>
+
+                        <th class="product">
+                            <img src="assets/pexels4.png" alt="">
+                            <p>Daisies</p>
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td class="qualities">Potency Concentration</td>
+                        <td class="highlight">10x</td>
+                        <td class="text">1x</td>
+                        <td class="text">1x</td>
+                        <td class="text">10x</td>
+                    </tr>
+
+                    <tr>
+                        <td class="qualities">Longevity</td>
+                        <td class="highlight"><span class="checks">✔</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✔</span></td>
+                    </tr>
+
+                    <tr>
+                        <td class="qualities">Sillage</td>
+                        <td class="highlight"><span class="checks">✔</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                    </tr>
+
+                    <tr>
+                        <td class="qualities">Bottle Design Score</td>
+                        <td class="highlight">9</td>
+                        <td class="text">5</td>
+                        <td class="text">6</td>
+                        <td class="text">2</td>
+                    </tr>
+
+                    <tr>
+                        <td class="qualities">Blend and Harmony</td>
+                        <td class="highlight"><span class="checks">✔</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                    </tr>
+
+                    <tr>
+                        <td class="qualities">Skin Compatibility</td>
+                        <td class="highlight"><span class="checks">✔</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                    </tr>
+
+                    <tr>
+                        <td class="qualities">Scent Profile</td>
+                        <td class="highlight"><span class="checks">✔</span></td>
+                        <td class="cross"><span class="circle-cross">✔</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                    </tr>
+
+                    <tr>
+                        <td class="qualities">Price vs Quality</td>
+                        <td class="highlight"><span class="checks">✔</span></td>
+                        <td class="cross"><span class="circle-cross">✔</span></td>
+                        <td class="cross"><span class="circle-cross">✖</span></td>
+                        <td class="cross"><span class="circle-cross">✔</span></td>
+                    </tr>
+                    <tr></tr>
+
+                </tbody>
+
+            </table>
+
+            <button class="cta">Try It Risk-Free</button>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <!-- Left Logo -->
+        <div class="footer-logo">
+            <h2>GTG</h2>
+        </div>
+        <div class="footer-container">
+            <!-- Navigation Links -->
+            <div class="footer-links">
+                <ul>
+                    <li>Home</li>
+                    <li>Shop</li>
+                    <li>Fragrances</li>
+                </ul>
+
+            </div>
+
+            <div class="footer-links">
+                <ul>
+                    <li>About&nbsp;Us</li>
+                    <li>Blog</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+
+
+
+            <!-- Social Icons -->
+            <div class="footer-social">
+                <p><img src="assets/Facebook.png" class="icon"> Facebook</p>
+                <p><img src="assets/Instagram.png" class="icon"> Instagram</p>
+                <p><img src="assets/X.png" class="icon"> X</p>
+            </div>
+
+            <!-- Newsletter Section -->
+            <div class="footer-newsletter">
+                <h4>Join our newsletter to stay up to date on features and releases.</h4>
+
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+
+                <p class="privacy-text">
+                    By subscribing you agree to with our <a href="#">Privacy Policy</a>
+                    and provide consent to receive updates from our company.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="Js/index.js"></script>
+</body>
+
+</html>
